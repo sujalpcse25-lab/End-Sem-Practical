@@ -1,0 +1,49 @@
+====================================================================
+MDM - Web Fundamentals & Basic Frontend Design (N-MDMWD301P)
+Practical Examination Task #04
+====================================================================
+
+TASK TITLE:
+Fitness & Gym Studio Landing Page
+
+OBJECTIVE:
+Design and build a responsive, interactive single-page web application for
+"Fitness & Gym Studio Landing Page" using semantic HTML5, the provided offline Tailwind CSS file
+(tailwind.min.css), the supplied images in the images/ folder, and vanilla
+JavaScript.
+
+MINIMUM REQUIRED SECTIONS:
+1. Responsive Navbar:
+   - Studio name + links (Home, Programs, Join Us, Contact)
+   - Must adapt cleanly across mobile and desktop screens.
+
+2. Header / Hero Section with Header Image:
+   - Display the topic heading (<h1>) and a brief tagline/call-to-action.
+   - Use the supplied hero image: images/gym-hero.jpg
+
+3. Responsive Cards Grid (using Tailwind CSS Breakpoints):
+   - Arrange 3 cards using Tailwind responsive grid classes
+     (e.g., grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6).
+     - Card 1: Strength Training (Image: images/program-strength.jpg) — Guided free-weight and resistance sessions (6 AM - 9 AM).
+     - Card 2: Cardio Blast (Image: images/program-cardio.jpg) — High-energy endurance and HIIT workouts (5 PM - 7 PM).
+     - Card 3: Yoga & Flexibility (Image: images/program-yoga.jpg) — Morning mobility, posture, and mindfulness classes.
+
+4. JavaScript-Based Form with Validation & Dynamic DOM Feedback:
+   - Free Trial & BMI Check Form (Name, Phone, Weight in kg, Height in cm) with JavaScript validation for positive numbers and live BMI score + health category display.
+   - Prevent default submission on invalid input, show clear inline/alert
+     error messages, and update the DOM dynamically on valid submission.
+
+5. Footer:
+   - Studio address, opening hours, and copyright notice.
+
+SUPPLIED RESOURCES IN THIS PACKAGE:
+- index.html        (Starter HTML file with attached tailwind.min.css & <h1>)
+- tailwind.min.css  (Offline Tailwind CSS file - DO NOT rely on internet CDN)
+- images/           (images/gym-hero.jpg, images/program-strength.jpg, images/program-cardio.jpg, images/program-yoga.jpg)
+- task-name.txt     (This task statement)
+
+INSTRUCTIONS:
+- Work independently without internet access.
+- Use semantic HTML tags (<header>, <nav>, <main>, <section>, <form>, <footer>).
+- Ensure there are no console errors before submission.
+====================================================================
